@@ -1,11 +1,11 @@
-Notebook 118
-Pencil 450
-Stapler 14
-Tape 58
-Label 300
-Glue 25
 
 Envelopes 500
-Rubber bands 900
-Markers 75
 Erasers 60
+Glue 25
+Label 300
+Markers 75
+Notebook 118
+Pencil 450
+Rubber bands 900
+Stapler 14
+Tape 58
